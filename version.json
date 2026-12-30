@@ -1,7 +1,7 @@
 {
-  "code": 318,
-  "name": "3.1.8",
-  "file": "HomeEye-3.1.8.apk",
-  "sha256": "a2987936ea3c2747fb218033bc9675c414ae174bdb195a9176a7128c339f2468",
-  "notes": "Thêm cách tìm thẻ nhớ cho cam Dahua đời mới. Đổi tên được từng camera trong Cài đặt."
+  "code": 320,
+  "name": "3.1.10",
+  "file": "HomeEye-3.1.10.apk",
+  "sha256": "b1d6a51fb989818d8c95ee19b1cbbef3911094da1ccb894d489261e60254d3a1",
+  "notes": "Đang bật tiếng thì vuốt hoặc mở cam nào nghe cam đó. Tắt rồi mở lại màn hình vẫn nghe tiếp."
 }
