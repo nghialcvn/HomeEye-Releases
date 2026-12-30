@@ -1,6 +1,7 @@
 {
-  "code": 316,
-  "name": "3.1.6",
-  "file": "HomeEye-3.1.6.apk",
-  "sha256": "de102846da0f5d97728bd92a0a4f8add383b68e4cc8c5727d8fc60b94498bc54"
+  "code": 317,
+  "name": "3.1.7",
+  "file": "HomeEye-3.1.7.apk",
+  "sha256": "4f2b62b1779ef813e6e59b2400ae4c175c2d8f6546d818bb548243799dcc6551",
+  "notes": "Thông báo nền có ảnh, chạm vào mở đúng lúc. Hết báo dồn dập. Chọn lúc nào thì báo. Sao lưu cài đặt ra file có khóa. Sửa lỗi cam không lên hình khi vào lại app nhanh."
 }
