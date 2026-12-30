@@ -1,7 +1,7 @@
 {
-  "code": 320,
-  "name": "3.1.10",
-  "file": "HomeEye-3.1.10.apk",
-  "sha256": "b1d6a51fb989818d8c95ee19b1cbbef3911094da1ccb894d489261e60254d3a1",
-  "notes": "Đang bật tiếng thì vuốt hoặc mở cam nào nghe cam đó. Tắt rồi mở lại màn hình vẫn nghe tiếp."
+  "code": 321,
+  "name": "3.2.0",
+  "file": "HomeEye-3.2.0.apk",
+  "sha256": "7420e36f91a9b306c38e7ed8f1e7642cf810a2ffc52d3c3b33eaeac33bf7b042",
+  "notes": "Giao diện sáng và tối với 4 tab. Xem sự kiện chung, lọc theo ngày, camera và loại, mở nhanh đoạn ghi liên quan. Theo dõi kết nối, ổ cứng và thẻ nhớ. Có thể gửi thử thông báo trong Cảnh báo hệ thống."
 }
