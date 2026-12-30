@@ -1,7 +1,7 @@
 {
-  "code": 317,
-  "name": "3.1.7",
-  "file": "HomeEye-3.1.7.apk",
-  "sha256": "4f2b62b1779ef813e6e59b2400ae4c175c2d8f6546d818bb548243799dcc6551",
-  "notes": "Thông báo nền có ảnh, chạm vào mở đúng lúc. Hết báo dồn dập. Chọn lúc nào thì báo. Sao lưu cài đặt ra file có khóa. Sửa lỗi cam không lên hình khi vào lại app nhanh."
+  "code": 318,
+  "name": "3.1.8",
+  "file": "HomeEye-3.1.8.apk",
+  "sha256": "a2987936ea3c2747fb218033bc9675c414ae174bdb195a9176a7128c339f2468",
+  "notes": "Thêm cách tìm thẻ nhớ cho cam Dahua đời mới. Đổi tên được từng camera trong Cài đặt."
 }
