@@ -1,7 +1,7 @@
 {
-  "code": 322,
-  "name": "3.3.0",
-  "file": "HomeEye-3.3.0.apk",
-  "sha256": "00dc8443fcb2088bb6368dac38db7ff7366bf13c2c084fef481fb528c31c8e37",
-  "notes": "Thêm bố cục 1 + 3, 1 + 5 và 1 + 7 bên cạnh lưới 1, 4, 9, 16 ô tùy thiết bị. Kéo thả để lưu thứ tự camera, chạm ô phụ để đổi mắt chính tạm thời. Xem camera trong cửa sổ nổi Android và chọn Tự động, HD hoặc SD cho từng camera hỗ trợ."
+  "code": 323,
+  "name": "4.0.0",
+  "file": "HomeEye-4.0.0.apk",
+  "sha256": "bdcfcc7750358c63ffa2e468ad0e4faa2e26ce5ef657cafdfe4126c558cf5164",
+  "notes": "Xem lại cùng lúc 1–4 camera, đánh dấu và xuất video MP4. Thêm widget, ba chế độ cảnh báo, âm báo riêng từng camera và vùng theo dõi. Cảnh báo khi camera bị che, lệch góc hoặc đứng hình. Tốc độ tua và nhận diện xe, chó mèo tùy thiết bị. Nhận diện người tại máy qua khuôn mặt là tính năng thử nghiệm, chỉ chạy khi bạn đồng ý."
 }
