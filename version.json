@@ -1,7 +1,7 @@
 {
-  "code": 329,
-  "name": "4.2.4",
-  "file": "HomeEye-4.2.4.apk",
-  "sha256": "56754294281af77aced530f0f0d0a921cff4bd8251685bfe02b6a8dd30d4245f",
-  "notes": "Sửa lỗi xem lại thẻ nhớ Dahua khi phiên kết nối hết hạn (287637505). Kiểm tra lại dung lượng thẻ khi mở lại app, bỏ qua kết quả cũ khi đổi mạng. Tắt tiếng khi về Trang chủ và cải thiện nhận diện nút xoay camera. Không cần định dạng thẻ để cập nhật."
+  "code": 332,
+  "name": "5.0.0",
+  "file": "HomeEye-5.0.0.apk",
+  "sha256": "f0b21b28e2e40398a81518358d1cdfcde72508e7431ccaf53cc61506f91b62d3",
+  "notes": "Thêm camera Dahua bằng cách quét QR hoặc chọn ảnh mã. Đối chiếu số sê-ri khi đăng nhập. Camera cần kết nối Wi-Fi trước. Giữ sao lưu và khôi phục bằng file mã hóa. Không cần tài khoản HomeEye."
 }
