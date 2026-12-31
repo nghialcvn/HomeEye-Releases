@@ -1,7 +1,7 @@
 {
-  "code": 327,
-  "name": "4.2.2",
-  "file": "HomeEye-4.2.2.apk",
-  "sha256": "8c72207361d4cf83add3b8eee3db75a7b27749015d55ad7be2d5a0dd9e3c4a81",
-  "notes": "Sửa lỗi 400 khi tìm video trên thẻ Dahua. Cập nhật dung lượng khi đổi thẻ. Hỗ trợ xác minh thẻ qua RPC2 trên camera cho phép định dạng qua CGI. Nếu nút bị khóa, xem Nhật ký. Hãy sao lưu trước khi định dạng vì thao tác này xóa toàn bộ dữ liệu trên thẻ."
+  "code": 329,
+  "name": "4.2.4",
+  "file": "HomeEye-4.2.4.apk",
+  "sha256": "56754294281af77aced530f0f0d0a921cff4bd8251685bfe02b6a8dd30d4245f",
+  "notes": "Sửa lỗi xem lại thẻ nhớ Dahua khi phiên kết nối hết hạn (287637505). Kiểm tra lại dung lượng thẻ khi mở lại app, bỏ qua kết quả cũ khi đổi mạng. Tắt tiếng khi về Trang chủ và cải thiện nhận diện nút xoay camera. Không cần định dạng thẻ để cập nhật."
 }
