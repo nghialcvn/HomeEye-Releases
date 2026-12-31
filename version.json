@@ -1,7 +1,7 @@
 {
-  "code": 324,
-  "name": "4.0.1",
-  "file": "HomeEye-4.0.1.apk",
-  "sha256": "982f15c6a7fd8bd4b53509189df63e5832636f85a4a6922e7ef4ba19d1bf1777",
-  "notes": "HomeEye nhớ nơi chỉnh lịch ghi của từng camera và hiển thị riêng lịch trên đầu ghi và thẻ nhớ. Sau khi lưu, app đọc lại lịch và cảnh báo nếu thiết bị chưa áp dụng. Mục Lưu trữ phân biệt lỗi đọc danh sách video với trường hợp không có bản ghi trong 6 giờ qua. Sửa lỗi lệch giờ trên một số đầu ghi Hikvision."
+  "code": 325,
+  "name": "4.2.0",
+  "file": "HomeEye-4.2.0.apk",
+  "sha256": "1135856365d3a4d721dac0dba0e4107ef476f5b180cd325de8e9c1f47752d10b",
+  "notes": "Xem lại bằng lịch tháng có chấm xanh ở ngày có video, riêng cho từng camera và nguồn. Tách số camera bật lịch ghi với số camera có video gần đây. Thêm kiểm tra hệ thống, cảnh báo lưu trữ, báo cáo 24 giờ, lọc sự kiện theo giờ, lưu mốc và đoạn video. Bổ sung tùy chọn tiết kiệm pin, dữ liệu di động và giảm sáng khi xem trực tiếp."
 }
