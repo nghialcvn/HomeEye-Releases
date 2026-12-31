@@ -1,7 +1,7 @@
 {
-  "code": 326,
-  "name": "4.2.1",
-  "file": "HomeEye-4.2.1.apk",
-  "sha256": "eccd550d521b26f4c3bc17e7f690195c978d20ac32fe4f977a1e3aa0d1f803fc",
-  "notes": "Lịch Xem lại chỉ đánh dấu chấm xanh ở ngày có video, bỏ dòng ngày bắt đầu. Thêm mục kiểm tra quyền ghi, lịch ghi, chuyển động và video trên thẻ nhớ. Cải thiện cách tìm video trên camera Dahua. Cho phép định dạng thẻ trên camera tương thích sau khi xác nhận. Hãy sao lưu trước vì định dạng sẽ xóa toàn bộ dữ liệu trên thẻ."
+  "code": 327,
+  "name": "4.2.2",
+  "file": "HomeEye-4.2.2.apk",
+  "sha256": "8c72207361d4cf83add3b8eee3db75a7b27749015d55ad7be2d5a0dd9e3c4a81",
+  "notes": "Sửa lỗi 400 khi tìm video trên thẻ Dahua. Cập nhật dung lượng khi đổi thẻ. Hỗ trợ xác minh thẻ qua RPC2 trên camera cho phép định dạng qua CGI. Nếu nút bị khóa, xem Nhật ký. Hãy sao lưu trước khi định dạng vì thao tác này xóa toàn bộ dữ liệu trên thẻ."
 }
