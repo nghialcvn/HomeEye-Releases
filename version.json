@@ -1,7 +1,7 @@
 {
-  "code": 332,
-  "name": "5.0.0",
-  "file": "HomeEye-5.0.0.apk",
-  "sha256": "f0b21b28e2e40398a81518358d1cdfcde72508e7431ccaf53cc61506f91b62d3",
-  "notes": "Thêm camera Dahua bằng cách quét QR hoặc chọn ảnh mã. Đối chiếu số sê-ri khi đăng nhập. Camera cần kết nối Wi-Fi trước. Giữ sao lưu và khôi phục bằng file mã hóa. Không cần tài khoản HomeEye."
+  "code": 333,
+  "name": "5.0.1",
+  "file": "HomeEye-5.0.1.apk",
+  "sha256": "8b18edd5ed2cdccb573663358fd6cd85d38de962490e0bafd8c0f9d8c1d0d780",
+  "notes": "Xem lại có mốc màu chuyển động, người và xe trên thanh thời gian. Lọc sự kiện, chuyển tới mốc trước hoặc sau, phóng to tới 32×. Chạm để xem trước sự kiện 3 giây nếu có video. Mốc phụ thuộc dữ liệu từ thiết bị và thông báo đã lưu."
 }
